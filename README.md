@@ -3,7 +3,7 @@
 An interactive business-intelligence dashboard for a global electronics retailer, built with **Streamlit** and **Plotly**.
 Course: BIDM – Section 5, Assignment 3.
 
-🔗 **Live app:** https://bidm-app-jjdh8a4szispcntappppjgub.streamlit.app
+🔗 **Live app:** https://bidm-bi-app-jjdh8a4szispcntappppjgub.streamlit.app/
 
 ## Screenshots
 ![Overview: KPIs, filters and automated insights](screenshots/overview.png)
